@@ -1,0 +1,18 @@
+[project]
+name = "frisk-analyzer"
+version = "1.0.0"
+description = "Financial Risk Intelligence System for Chinese A-Share Companies"
+requires-python = ">=3.10"
+dependencies = [
+    "akshare>=1.14.0",
+    "pandas>=2.0.0",
+    "numpy>=1.24.0",
+    "scipy>=1.10.0",
+    "scikit-learn>=1.3.0",
+    "streamlit>=1.28.0",
+    "plotly>=5.17.0",
+    "xlsxwriter>=3.1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4.0"]

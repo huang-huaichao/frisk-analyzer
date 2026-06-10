@@ -1,0 +1,625 @@
+[
+  {
+    "ticker": "600053",
+    "name": "九鼎",
+    "st_label": "*ST九鼎",
+    "full_name": "昆吾九鼎投资控股股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600079",
+    "name": "人福",
+    "st_label": "ST人福",
+    "full_name": "人福医药集团股份公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600080",
+    "name": "金花",
+    "st_label": "ST金花",
+    "full_name": "金花企业(集团)股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600082",
+    "name": "海泰",
+    "st_label": "ST海泰",
+    "full_name": "天津海泰科技发展股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600084",
+    "name": "尼雅",
+    "st_label": "*ST尼雅",
+    "full_name": "中信尼雅葡萄酒股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600107",
+    "name": "尔雅",
+    "st_label": "*ST尔雅",
+    "full_name": "湖北美尔雅股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600119",
+    "name": "长投",
+    "st_label": "*ST长投",
+    "full_name": "长发集团长江投资实业股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600136",
+    "name": "明诚",
+    "st_label": "ST明诚",
+    "full_name": "武汉明诚文化体育集团股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600165",
+    "name": "宁科",
+    "st_label": "ST宁科",
+    "full_name": "宁夏中科生物科技股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600169",
+    "name": "太重",
+    "st_label": "ST太重",
+    "full_name": "太原重工股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600180",
+    "name": "瑞茂",
+    "st_label": "*ST瑞茂",
+    "full_name": "瑞茂通供应链管理股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600187",
+    "name": "国中",
+    "st_label": "*ST国中",
+    "full_name": "黑龙江国中水务股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600228",
+    "name": "返利",
+    "st_label": "*ST返利",
+    "full_name": "返利网数字科技股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600238",
+    "name": "椰岛",
+    "st_label": "*ST椰岛",
+    "full_name": "海南椰岛(集团)股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600239",
+    "name": "云城",
+    "st_label": "ST云城",
+    "full_name": "云南城投置业股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600243",
+    "name": "海华",
+    "st_label": "*ST海华",
+    "full_name": "青海华鼎实业股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600265",
+    "name": "景谷",
+    "st_label": "*ST景谷",
+    "full_name": "云南景谷林业股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600289",
+    "name": "信通",
+    "st_label": "ST信通",
+    "full_name": "亿阳信通股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600302",
+    "name": "标准",
+    "st_label": "ST标准",
+    "full_name": "西安标准工业股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600337",
+    "name": "美克",
+    "st_label": "ST美克",
+    "full_name": "美克国际家居用品股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600340",
+    "name": "华幸",
+    "st_label": "*ST华幸",
+    "full_name": "华夏幸福基业股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600365",
+    "name": "通葡",
+    "st_label": "ST通葡",
+    "full_name": "通化葡萄酒股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600370",
+    "name": "三房",
+    "st_label": "*ST三房",
+    "full_name": "江苏三房巷聚材股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600381",
+    "name": "春天",
+    "st_label": "*ST春天",
+    "full_name": "青海春天药用资源科技股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600423",
+    "name": "柳化",
+    "st_label": "*ST柳化",
+    "full_name": "柳州化工股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600476",
+    "name": "湘邮",
+    "st_label": "*ST湘邮",
+    "full_name": "湖南湘邮科技股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600491",
+    "name": "龙元",
+    "st_label": "ST龙元",
+    "full_name": "龙元建设集团股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600525",
+    "name": "长园",
+    "st_label": "ST长园",
+    "full_name": "长园科技集团股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600537",
+    "name": "亿晶",
+    "st_label": "*ST亿晶",
+    "full_name": "亿晶光电科技股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600543",
+    "name": "莫高",
+    "st_label": "*ST莫高",
+    "full_name": "甘肃莫高实业发展股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600568",
+    "name": "中珠",
+    "st_label": "ST中珠",
+    "full_name": "中珠医疗控股股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600581",
+    "name": "八钢",
+    "st_label": "*ST八钢",
+    "full_name": "新疆八一钢铁股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600624",
+    "name": "复华",
+    "st_label": "ST复华",
+    "full_name": "上海复旦复华科技股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600678",
+    "name": "金顶",
+    "st_label": "ST金顶",
+    "full_name": "四川金顶(集团)股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600730",
+    "name": "高科",
+    "st_label": "*ST高科",
+    "full_name": "中国高科集团股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600734",
+    "name": "实达",
+    "st_label": "*ST实达",
+    "full_name": "福建实达集团股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600735",
+    "name": "新华锦",
+    "st_label": "ST新华锦",
+    "full_name": "山东新华锦国际股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600745",
+    "name": "闻泰",
+    "st_label": "*ST闻泰",
+    "full_name": "闻泰科技股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600753",
+    "name": "海钦",
+    "st_label": "*ST海钦",
+    "full_name": "福建海钦能源集团股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600759",
+    "name": "洲际",
+    "st_label": "ST洲际",
+    "full_name": "洲际油气股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600777",
+    "name": "新潮",
+    "st_label": "*ST新潮",
+    "full_name": "山东新潮能源股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600818",
+    "name": "中路",
+    "st_label": "ST中路",
+    "full_name": "中路股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600889",
+    "name": "京化",
+    "st_label": "*ST京化",
+    "full_name": "南京化纤股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600892",
+    "name": "大晟",
+    "st_label": "*ST大晟",
+    "full_name": "大晟时代文化投资股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "600965",
+    "name": "福成",
+    "st_label": "*ST福成",
+    "full_name": "河北福成五丰食品股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "601010",
+    "name": "文峰",
+    "st_label": "ST文峰",
+    "full_name": "文峰大世界连锁发展股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "601718",
+    "name": "际华",
+    "st_label": "ST际华",
+    "full_name": "际华集团股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "603008",
+    "name": "喜临门",
+    "st_label": "ST喜临门",
+    "full_name": "喜临门健康睡眠科技股份公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "603021",
+    "name": "华鹏",
+    "st_label": "*ST华鹏",
+    "full_name": "山东华鹏玻璃股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "603189",
+    "name": "网达",
+    "st_label": "*ST网达",
+    "full_name": "上海网达软件股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "603261",
+    "name": "立航",
+    "st_label": "*ST立航",
+    "full_name": "成都立航科技股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "603272",
+    "name": "联翔",
+    "st_label": "*ST联翔",
+    "full_name": "浙江联翔智能家居股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "603359",
+    "name": "东珠",
+    "st_label": "*ST东珠",
+    "full_name": "东珠生态环保股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "603377",
+    "name": "东时",
+    "st_label": "ST东时",
+    "full_name": "东方时尚驾驶学校股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "603378",
+    "name": "亚士",
+    "st_label": "*ST亚士",
+    "full_name": "亚士创能科技(上海)股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "603389",
+    "name": "亚振",
+    "st_label": "*ST亚振",
+    "full_name": "亚振家居股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "603398",
+    "name": "沐邦",
+    "st_label": "*ST沐邦",
+    "full_name": "江西沐邦高科股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "603429",
+    "name": "集友",
+    "st_label": "*ST集友",
+    "full_name": "安徽集友新材料股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "603517",
+    "name": "绝味",
+    "st_label": "ST绝味",
+    "full_name": "绝味食品股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "603557",
+    "name": "起步",
+    "st_label": "*ST起步",
+    "full_name": "起步股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "603559",
+    "name": "通脉",
+    "st_label": "ST通脉",
+    "full_name": "中通国脉通信股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "603580",
+    "name": "艾艾",
+    "st_label": "*ST艾艾",
+    "full_name": "艾艾精密工业输送系统(上海)股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "603595",
+    "name": "东尼",
+    "st_label": "ST东尼",
+    "full_name": "浙江东尼电子股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "603718",
+    "name": "海利",
+    "st_label": "*ST海利",
+    "full_name": "上海海利生物技术股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "603729",
+    "name": "龙韵",
+    "st_label": "ST龙韵",
+    "full_name": "上海龙韵文创科技集团股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "603789",
+    "name": "星农",
+    "st_label": "ST星农",
+    "full_name": "星光农机股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "603813",
+    "name": "原尚",
+    "st_label": "*ST原尚",
+    "full_name": "广东原尚物流股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "603822",
+    "name": "嘉澳",
+    "st_label": "ST嘉澳",
+    "full_name": "浙江嘉澳环保科技股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "603825",
+    "name": "华扬",
+    "st_label": "ST华扬",
+    "full_name": "华扬联众数字技术股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "603828",
+    "name": "利达",
+    "st_label": "*ST利达",
+    "full_name": "苏州柯利达装饰股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "603838",
+    "name": "四通",
+    "st_label": "*ST四通",
+    "full_name": "广东四通集团股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "603843",
+    "name": "正平",
+    "st_label": "*ST正平",
+    "full_name": "正平路桥建设股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "603869",
+    "name": "智知",
+    "st_label": "ST智知",
+    "full_name": "新智认知数字科技股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "603922",
+    "name": "金鸿顺",
+    "st_label": "ST金鸿顺",
+    "full_name": "苏州金鸿顺汽车部件股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "603959",
+    "name": "百利",
+    "st_label": "ST百利",
+    "full_name": "湖南百利工程科技股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "605199",
+    "name": "葫芦娃",
+    "st_label": "ST葫芦娃",
+    "full_name": "海南葫芦娃药业集团股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "605336",
+    "name": "帅电",
+    "st_label": "*ST帅电",
+    "full_name": "浙江帅丰电器股份有限公司",
+    "exchange": "主板A股"
+  },
+  {
+    "ticker": "688022",
+    "name": "瀚川",
+    "st_label": "ST瀚川",
+    "full_name": "苏州瀚川智能科技股份有限公司",
+    "exchange": "科创板"
+  },
+  {
+    "ticker": "688033",
+    "name": "天宜",
+    "st_label": "*ST天宜",
+    "full_name": "北京天宜上佳高新材料股份有限公司",
+    "exchange": "科创板"
+  },
+  {
+    "ticker": "688053",
+    "name": "思科瑞",
+    "st_label": "ST思科瑞",
+    "full_name": "成都思科瑞微电子股份有限公司",
+    "exchange": "科创板"
+  },
+  {
+    "ticker": "688066",
+    "name": "航图",
+    "st_label": "*ST航图",
+    "full_name": "航天宏图信息技术股份有限公司",
+    "exchange": "科创板"
+  },
+  {
+    "ticker": "688076",
+    "name": "诺泰",
+    "st_label": "ST诺泰",
+    "full_name": "江苏诺泰澳赛诺生物制药股份有限公司",
+    "exchange": "科创板"
+  },
+  {
+    "ticker": "688184",
+    "name": "帕瓦",
+    "st_label": "ST帕瓦",
+    "full_name": "浙江帕瓦新能源股份有限公司",
+    "exchange": "科创板"
+  },
+  {
+    "ticker": "688201",
+    "name": "信安",
+    "st_label": "ST信安",
+    "full_name": "北京信安世纪科技股份有限公司",
+    "exchange": "科创板"
+  },
+  {
+    "ticker": "688270",
+    "name": "臻镭",
+    "st_label": "ST臻镭",
+    "full_name": "浙江臻镭科技股份有限公司",
+    "exchange": "科创板"
+  },
+  {
+    "ticker": "688496",
+    "name": "清越",
+    "st_label": "*ST清越",
+    "full_name": "苏州清越光电科技股份有限公司",
+    "exchange": "科创板"
+  },
+  {
+    "ticker": "688622",
+    "name": "禾信",
+    "st_label": "*ST禾信",
+    "full_name": "广州禾信仪器股份有限公司",
+    "exchange": "科创板"
+  },
+  {
+    "ticker": "688646",
+    "name": "逸飞",
+    "st_label": "ST逸飞",
+    "full_name": "武汉逸飞激光股份有限公司",
+    "exchange": "科创板"
+  },
+  {
+    "ticker": "900915",
+    "name": "中路B",
+    "st_label": "ST中路B",
+    "full_name": "中路股份有限公司",
+    "exchange": "主板B股"
+  }
+]

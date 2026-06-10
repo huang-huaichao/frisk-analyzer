@@ -1,0 +1,120 @@
+{
+  "version": "1.5A-calibrated",
+  "description": "Calibrated on train set (42 distress + 42 control companies), seed=42, method=youden",
+  "models": {
+    "C-Score": {
+      "model": "C-Score",
+      "method": "youden",
+      "threshold_high": 1.3,
+      "threshold_low": 0.7,
+      "youden_index": 0.1349,
+      "sensitivity": 0.3651,
+      "specificity": 0.7698,
+      "auc_roc": 0.4715,
+      "n_distress": 126,
+      "n_control": 126,
+      "n_distress_orig": 126,
+      "n_control_orig": 126,
+      "iqr_removed": 0,
+      "economic_narrative": "C-Score 模型结构在 A 股基本合理（无干扰因子），但整体区分力有限。校准方向：阈值适度调整，不预期大幅改善。"
+    },
+    "F-Score": {
+      "model": "F-Score",
+      "method": "youden",
+      "threshold_high": 4.3,
+      "threshold_low": 3.7,
+      "youden_index": 0.2222,
+      "sensitivity": 0.4603,
+      "specificity": 0.7619,
+      "auc_roc": 0.6079,
+      "n_distress": 126,
+      "n_control": 126,
+      "n_distress_orig": 126,
+      "n_control_orig": 126,
+      "iqr_removed": 0,
+      "economic_narrative": "F-Score 的因子结构在 A 股基本合理（无严重干扰因子），但大部分因子区分度弱。F1(ROE)和F9(资产增长)是主要驱动力。校准方向：阈值适度调整即可。",
+      "data_quality_warnings": [
+        "F8(资产周转率上升): A股资产周转率基数偏低，同比改善容易触发，属已知干扰因子"
+      ]
+    },
+    "G-Score": {
+      "model": "G-Score",
+      "method": "youden",
+      "threshold_high": 3.15,
+      "threshold_low": 2.85,
+      "youden_index": 0.373,
+      "sensitivity": 0.5794,
+      "specificity": 0.7937,
+      "auc_roc": 0.6423,
+      "n_distress": 126,
+      "n_control": 126,
+      "n_distress_orig": 126,
+      "n_control_orig": 126,
+      "iqr_removed": 0,
+      "economic_narrative": "G-Score 在 A 股表现中等（Phase 1.5A AUC=0.72）。G1(ROA)是唯一驱动因子。校准方向：适度调整阈值。",
+      "data_quality_warnings": [
+        "G5(研发持续投入): 2018年前A股未强制披露研发费用，大量0值",
+        "G6(资本支出持续): 两组触发率均为0%，capex_prev 数据可能缺失"
+      ]
+    },
+    "M-Score": {
+      "model": "M-Score",
+      "method": "youden",
+      "threshold_high": -1.0149,
+      "threshold_low": -0.8058,
+      "youden_index": 0.1093,
+      "sensitivity": 0.2973,
+      "specificity": 0.812,
+      "auc_roc": 0.5124,
+      "n_distress": 111,
+      "n_control": 117,
+      "n_distress_orig": 126,
+      "n_control_orig": 126,
+      "iqr_removed": 24,
+      "economic_narrative": "M-Score 是最难校准的模型：7/8 因子区分度弱，且存在极端异常值问题。校准策略：(1)先做 IQR 过滤去除极端值，(2)在过滤后数据上搜索阈值。即使校准后，M-Score 在 A 股的有效性仍需谨慎评估。",
+      "data_quality_warnings": [
+        "DSRI(应收账款指数): 受雅百特等极端异常值影响，需 IQR 过滤",
+        "SGI(营收增长指数): 标准差远超均值，IQR 过滤后更可靠"
+      ]
+    },
+    "O-Score": {
+      "model": "O-Score",
+      "method": "youden",
+      "threshold_high": -8.3603,
+      "threshold_low": -7.5578,
+      "youden_index": 0.5075,
+      "sensitivity": 0.6387,
+      "specificity": 0.8689,
+      "auc_roc": 0.7802,
+      "n_distress": 119,
+      "n_control": 122,
+      "n_distress_orig": 126,
+      "n_control_orig": 126,
+      "iqr_removed": 11,
+      "economic_narrative": "O-Score 是最有潜力的模型——AUC=0.82 为全场最高（Phase 1.5A）。NITA(净利润/总资产, AUC=0.817)和 INTWO(连续亏损, AUC=0.639)是核心驱动力。校准方向：阈值大幅下移，补偿 SIZE 和 CFO 因子对大盘股的过度惩罚。",
+      "data_quality_warnings": [
+        "SIZE: A股公司规模偏大，log(总资产)均值约25，远超Ohlson原始样本(约20)",
+        "CFO: 经营现金流/总负债A股对照均值仅0.02，远低于美国基准0.15"
+      ]
+    },
+    "Z-Score": {
+      "model": "Z-Score",
+      "method": "youden",
+      "threshold_high": 0.6146,
+      "threshold_low": 0.3996,
+      "youden_index": 0.3651,
+      "sensitivity": 0.6111,
+      "specificity": 0.754,
+      "auc_roc": 0.7196,
+      "n_distress": 126,
+      "n_control": 126,
+      "n_distress_orig": 126,
+      "n_control_orig": 126,
+      "iqr_removed": 0,
+      "economic_narrative": "Z-Score 是 A 股适配问题最严重的模型。5 个因子中 3 个被 A 股结构性偏差扭曲：资产周转率偏低（重资产行业）、市值/负债数据缺失、EBIT率整体偏低。校准方向：阈值大幅下移。仅 X2(留存收益/总资产, AUC=0.774) 保留可靠区分力。",
+      "data_quality_warnings": [
+        "X4(市值/总负债): 98% 零值，market_cap 未正确填充，退化为账面权益/负债"
+      ]
+    }
+  }
+}
